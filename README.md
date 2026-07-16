@@ -34,3 +34,11 @@ Enter a task (or type 'done' to finish): done
 
 Thank you for using To-Do List!
 ```
+
+## Output Screenshot
+
+![To-Do List Output](output.png)
+
+## Author
+
+Mahnoor Ibbadat Ali
